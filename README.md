@@ -13,34 +13,28 @@ Ask for a painting, a storyboard of a scene, or a few drawings that move:
 
 ## What you need
 
-- A Mac with **Sunshine Story Reels** from the Mac App Store, in Applications, where the App
-  Store puts it.
-- Sunshine open, with **File ▸ Let an Assistant Draw** switched on. It is off until you switch
-  it on, and it stays as you left it.
+- A Mac with **Sunshine Story Reels** from the Mac App Store.
+- Claude's app for the Mac.
+- The two joined, once: in Sunshine choose **File ▸ Connect to Claude…** and press Install when
+  Claude asks. That gives Claude its hands in Sunshine — look, draw, turn the panel, play the film.
+  Nothing is typed anywhere and no account is asked for.
+- Sunshine open while Claude draws, with **File ▸ Let an Assistant Draw** switched on (connecting
+  switches it on). It stays as you left it, and it is yours to switch off.
 
 ## What is in here
 
-- `.mcp.json`: the go-between. It names one program, the Sunshine app you installed from the Mac
-  App Store, where the App Store puts it, and starts it with `--mcp`. Run that way the app opens
-  no window; it passes what Claude asks to the Sunshine that is open, and the answer back. There
-  is no script and no code in this repository: the go-between is the app itself, written in Swift.
-- `skills/paint-in-sunshine`: how to build a picture from broad to fine, and how panels and a
-  film work.
-
-The six tools: look at the room, draw on the panel, turn to or change a panel, begin or open a
-project, play or export the film, and anything else a hand can do (undo, a key, a switch).
+A skill, `skills/paint-in-sunshine`: how a picture is built from broad to fine, what each thing
+on the desk does, and how panels make a film. There is no program, no script and no server in this
+repository. The hands themselves are in the Sunshine app, which is where they belong: Anthropic's
+directory takes a go-between that runs on your own computer only from verified organizations, so
+Sunshine does the joining itself.
 
 ## Privacy Policy
 
-This plugin runs on your Mac only and speaks only to the Sunshine that is open on it. It sends
-nothing anywhere, collects nothing and asks for no account. What Claude is shown of your film, a
+This plugin is a page of instructions for Claude. It runs nothing, sends nothing anywhere,
+collects nothing and asks for no account. What Claude is shown of your film, a
 picture of Sunshine's window, goes to Claude as anything you show it does. Sunshine's own
 policy is at https://lonestargames.net/privacy.
-
-## Not in a plain chat
-
-A plugin's local go-between runs in Claude Code and in Cowork. For a chat in Claude's Mac app,
-use Sunshine's own **File ▸ Connect to Claude…** instead: it does the same joining in one step.
 
 ## Licence
 

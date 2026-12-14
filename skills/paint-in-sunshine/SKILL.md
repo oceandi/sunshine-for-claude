@@ -13,8 +13,12 @@ is a line you lay, kept as a line in the person's own file, where they can undo 
 ## Before the first mark
 
 1. Call `sunshine_look`. It says which project and panel are open and shows the window.
-2. If it cannot reach the app, say so plainly: Sunshine has to be open, with
-   **File ▸ Let an Assistant Draw** switched on. Do not go on as if it had worked.
+2. If there is no `sunshine_look` among your tools, Sunshine has not been joined to Claude yet.
+   Say so, and say how, in these words: open Sunshine on the Mac, choose **File ▸ Connect to
+   Claude…**, and press Install when Claude asks. Then they ask again. Do not pretend to draw, and
+   do not offer a picture made some other way in its place.
+   If the tool is there but cannot reach the app, Sunshine has to be open, with **File ▸ Let an
+   Assistant Draw** switched on. Do not go on as if it had worked.
 3. Draw in the film that is open unless the person asked for a new one. A film that has
    drawings in it is their work: add a panel (`sunshine_panel` with `new`) rather than draw
    over what is there, unless they asked you to change it.

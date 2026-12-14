@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "sunshine": {
-      "command": "/Applications/Sunshine.app/Contents/MacOS/Sunshine",
-      "args": ["--mcp"]
-    }
-  }
-}
