@@ -13,15 +13,17 @@ Ask for a painting, a storyboard of a scene, or a few drawings that move:
 
 ## What you need
 
-- A Mac with **Sunshine Story Reels** from the Mac App Store.
+- A Mac with **Sunshine Story Reels** from the Mac App Store, in Applications, where the App
+  Store puts it.
 - Sunshine open, with **File ▸ Let an Assistant Draw** switched on. It is off until you switch
   it on, and it stays as you left it.
 
 ## What is in here
 
-- `.mcp.json` and `bin/sunshine.sh`: the go-between. The script starts one program, the Sunshine
-  app you installed, with `--mcp`. Run that way the app opens no window; it passes what Claude
-  asks to the Sunshine that is open, and the answer back. The script downloads nothing.
+- `.mcp.json`: the go-between. It names one program, the Sunshine app you installed from the Mac
+  App Store, where the App Store puts it, and starts it with `--mcp`. Run that way the app opens
+  no window; it passes what Claude asks to the Sunshine that is open, and the answer back. There
+  is no script and no code in this repository: the go-between is the app itself, written in Swift.
 - `skills/paint-in-sunshine`: how to build a picture from broad to fine, and how panels and a
   film work.
 
