@@ -34,7 +34,7 @@ Sunshine does the joining itself.
 This plugin is a page of instructions for Claude. It runs nothing, sends nothing anywhere,
 collects nothing and asks for no account. What Claude is shown of your film, a
 picture of Sunshine's window, goes to Claude as anything you show it does. Sunshine's own
-policy is at https://lonestargames.net/privacy.
+policy: https://lonestargames.net/privacy
 
 ## Licence
 

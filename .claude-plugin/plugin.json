@@ -1,10 +1,22 @@
 {
   "name": "sunshine-story-reels",
   "displayName": "Sunshine",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Draw and paint in Sunshine Story Reels on your Mac, mark by mark: storyboards, paintings, a film.",
-  "author": { "name": "Lonestar Games", "url": "https://lonestargames.net" },
+  "author": {
+    "name": "Lonestar Games",
+    "url": "https://lonestargames.net"
+  },
   "homepage": "https://lonestargames.net",
   "license": "MIT",
-  "keywords": ["storyboard", "drawing", "painting", "film", "animation"]
+  "keywords": [
+    "storyboard",
+    "drawing",
+    "painting",
+    "film",
+    "animation"
+  ],
+  "privacyPolicyUrl": "https://lonestargames.net/privacy",
+  "supportUrl": "https://lonestargames.net",
+  "repository": "https://github.com/oceandi/sunshine-for-claude"
 }
