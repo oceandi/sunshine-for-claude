@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sunshine": {
+      "command": "/bin/sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/sunshine.sh"]
+    }
+  }
+}
